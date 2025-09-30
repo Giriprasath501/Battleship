@@ -1,0 +1,135 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f7fa;
+  color: #222;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0;
+  padding: 20px;
+}
+
+h1, h2 {
+  text-align: center;
+  margin: 5px 0;
+}
+
+.boards-container {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+.board-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#player-board,
+#computer-board {
+  display: grid;
+  grid-template-columns: repeat(10, 30px);
+  grid-template-rows: repeat(10, 30px);
+  gap: 2px;
+  margin-top: 10px;
+  background: #cfd8dc;
+  padding: 2px;
+  border: 2px solid #333;
+}
+
+.cell {
+  width: 30px;
+  height: 30px;
+  background: #fff;
+  border: 1px solid #333;
+  box-sizing: border-box;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+#computer-board .cell:hover {
+  background: #d9f0ff;
+  transform: scale(1.05);
+}
+
+.cell.ship {
+  background: #666;
+}
+
+.cell.hit {
+  background: #e63946;
+}
+
+.cell.miss {
+  background: #a8dadc;
+}
+
+.cell.highlight {
+  
+}
+
+
+.ship-container {
+  display: flex;
+  flex-direction: column; 
+  gap: 15px;              
+  align-items: flex-start;
+}
+
+
+
+.ship-container .ship {
+    border: 2px solid transparent;
+    transition: all 0.2s ease-in-out;
+    padding: 10px;
+    margin-bottom: 5px;
+    background-color: #607d8b;
+    color: white;
+    text-align: center;
+    cursor: grab;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.ship-container .ship.selected {
+    border-color: #ffc107;
+    box-shadow: 0 0 10px #ffc107;
+}
+
+
+.ship-container .ship.dragging {
+    opacity: 0.4;
+}
+
+
+.ship-container .ship.vertical {
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+}
+
+
+.cell.drag-over {
+    background-color: #8bc34a !important; 
+}
+
+
+
+
+
+.ship:active {
+  cursor: grabbing;
+}
+
+
+#rotate-btn {
+  margin-top: 10px;
+  padding: 5px 10px;
+  cursor: pointer;
+  background-color: #2196f3;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+}

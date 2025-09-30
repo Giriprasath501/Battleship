@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Battleship</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Battleship</h1>
+  <div style="display:flex; gap:20px;">
+  <div>
+    <h2>Player</h2>
+    <div id="player-board"></div>
+  </div>
+  <div>
+    <h2>Computer</h2>
+    <div id="computer-board"></div>
+  </div>
+  <div class="ship-container">
+      <h2>Ships</h2>
+      <div class="ship" data-length="2" data-orientation="horizontal">2</div>
+      <div class="ship" data-length="3" data-orientation="horizontal">3</div>
+      <div class="ship" data-length="3" data-orientation="horizontal">3</div>
+      <div class="ship" data-length="4" data-orientation="horizontal">4</div>
+      <div class="ship" data-length="5" data-orientation="horizontal">5</div>
+      <button id="rotate-btn">Rotate Selected Ship</button>
+    </div>
+</div>
+
+<div id="overlay" class="overlay"></div>
+  <script type="module" src="index.js"></script>
+</body>
+</html>
